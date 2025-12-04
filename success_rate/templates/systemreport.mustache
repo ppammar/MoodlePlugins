@@ -1,0 +1,50 @@
+<div class="system-success-report">
+
+    <h2>{{#str}} systemreport, local_success_rate {{/str}}</h2>
+
+    <table class="generaltable system-success-table">
+        <thead>
+            <tr>
+                <th>{{#str}} course {{/str}}</th>
+                <th>{{#str}} shortname {{/str}}</th>
+                <th>{{#str}} category {{/str}}</th>
+                <th>{{#str}} studentsboth, local_success_rate {{/str}}</th>
+                <th>{{#str}} avgprescore, local_success_rate {{/str}}</th>
+                <th>{{#str}} avgprepercent, local_success_rate {{/str}}</th>
+                <th>{{#str}} avgpostscore, local_success_rate {{/str}}</th>
+                <th>{{#str}} avgpostpercent, local_success_rate {{/str}}</th>
+                <th>{{#str}} avgimprovement, local_success_rate {{/str}}</th>
+                <th>{{#str}} avgexecutive, local_success_rate {{/str}}</th>
+                <th>{{#str}} successrate, local_success_rate {{/str}}</th>
+                <th>{{#str}} viewcourse, local_success_rate {{/str}}</ht>
+            </tr>
+        </thead>
+
+        <tbody>
+            {{#courses}}
+            <tr>
+                <td>{{fullname}}</td>
+                <td>{{shortname}}</td>
+                <td>{{category}}</td>
+                <td>{{studentsboth}}</td>
+                <td>{{avg_pre_raw}}</td>
+                <td>{{avg_pre_percent}}%</td>
+                <td>{{avg_post_raw}}</td>
+                <td>{{avg_post_percent}}%</td>
+                <td>{{avg_improvement}}%</td>
+                <td>{{avg_executive}}%</td>
+                <td>{{success_rate}}%</td>
+                <td><a href="{{reporturl}}">{{#str}} view {{/str}}</a></td>
+            </tr>
+            {{/courses}}
+        </tbody>
+    </table>
+
+    <div style="margin-top:20px;text-align:center;">
+        <a class="btn btn-primary" href="{{exporturl}}">
+            {{#str}} downloadsystemreport, local_success_rate {{/str}}
+        </a>
+    </div>
+
+</div>
+

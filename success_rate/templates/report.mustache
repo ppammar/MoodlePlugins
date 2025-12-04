@@ -1,0 +1,71 @@
+<div class="success-rate-reps">
+<div class="success-rate-title">
+<h3 cliass="success-title">
+    {{#str}} report_title, local_success_rate, {{coursename}} {{/str}}
+</h3>
+</div>
+<table class="generaltable success-rate-table">
+    <thead>
+        <tr>
+            <th class="border-left">{{#str}} fullname {{/str}}</th>
+            <th>{{#str}} email {{/str}}</th>
+            <th>{{#str}} quiz1, local_success_rate {{/str}}</th>
+            <th>{{#str}} quiz1percent, local_success_rate {{/str}}</th>
+            <th>{{#str}} quiz2, local_success_rate {{/str}}</th>
+            <th>{{#str}} quiz2percent, local_success_rate {{/str}}</th>
+            <th>{{#str}} improvement, local_success_rate {{/str}}</th>
+            <th class="executive-col border-right">{{#str}} executive, local_success_rate {{/str}}</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{#rows}}
+        <tr>
+            <td class="fullname-col border-left">{{fullname}}</td>
+            <td>{{email}}</td>
+            <td>{{quiz1}}</td>
+            <td>{{quiz1percent}}</td>
+            <td>{{quiz2}}</td>
+            <td>{{quiz2percent}}</td>
+            <td>{{improvement}}</td>
+            <td class="executive-col border-right">{{executive}}</td>
+        </tr>
+        {{/rows}}
+
+        {{#averagerow}}
+        <tr class="overallavg border-left border-right">
+            <td colspan="2"><strong>{{#str}} overallaverage, local_success_rate {{/str}}</strong></td>
+            <td><strong>{{avg_quiz1}}</strong></td>
+            <td><strong>{{avg_quiz1percent}}</strong></td>
+            <td><strong>{{avg_quiz2}}</strong></td>
+            <td><strong>{{avg_quiz2percent}}</strong></td>
+            <td><strong>{{avg_improvement}}</strong></td>
+            <td><strong>{{avg_executive}}</strong></td>
+        </tr>
+        {{/averagerow}}
+    </tbody>
+</table>
+
+<div class="success-kpis">
+    <table class="generaltable success-kpi-table" style="width: 100%;">
+        <tr>
+            <td style="width: 50%;">{{#str}} groupraw, local_success_rate {{/str}}</td>
+            <td style="width: 50%;">{{groupraw}}</td>
+        </tr>
+        <tr>
+            <td style="width: 50%;">{{#str}} groupexec, local_success_rate {{/str}}</td>
+            <td style="width: 50%;">{{groupexec}}</td>
+        </tr>
+        <tr>
+            <td style="width: 50%;">{{#str}} successrate, local_success_rate {{/str}}</td>
+            <td style="width: 50%;">{{successrate}}</td>
+        </tr>
+        <tr>
+    	    <td colspan="2" style="text-align: center; padding-top: 20px;">
+		        <a class="btn btn-success" href="{{downloadurl}}" target="_blank">
+           		 {{#str}} downloadsuccessrate, local_success_rate {{/str}}
+        		</a>
+    	    </td>
+	</tr>
+    </table>
+</div>
+</div>

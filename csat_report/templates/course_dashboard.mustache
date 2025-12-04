@@ -1,0 +1,42 @@
+{{!
+    @template local_csat_report/course_dashboard
+
+    Course-level CSAT dashboard.
+    Context same as site_dashboard but for one course.
+}}
+
+<div class="csat-course-dashboard">
+
+    <div class="d-flex justify-content-between mb-3">
+        <h3>{{title}}</h3>
+        <div>
+            <a class="btn btn-sm btn-outline-primary" href="{{exportcsv}}">{{#str}}export_csv, local_csat_report{{/str}}</a>
+            <a class="btn btn-sm btn-outline-primary" href="{{exportxls}}">{{#str}}export_xls, local_csat_report{{/str}}</a>--==
+            <a class="btn btn-sm btn-outline-primary" href="{{exportpdf}}">{{#str}}export_pdf, local_csat_report{{/str}}</a>
+        </div>
+    </div>
+
+    {{> local_csat_report/overall_cards summary}}
+
+    <div class="row mb-4">
+        <div class="col-md-6">{{{csatchart}}}</div>
+        <div class="col-md-6">
+            <h4>{{#str}}bydimension, local_csat_report{{/str}}</h4>
+            {{{dimensionchart}}}
+            {{{dimensiontable}}}
+        </div>
+    </div>
+
+    {{#likertchart}}
+    <div class="mb-4">
+        <h4>{{#str}}likertaverages, local_csat_report{{/str}}</h4>
+        {{{likertchart}}}
+    </div>
+    {{/likertchart}}
+
+    {{#warnings}}
+    <div class="alert alert-warning">{{warnings}}</div>
+    {{/warnings}}
+
+</div>
+

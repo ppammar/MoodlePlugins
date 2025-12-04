@@ -1,0 +1,60 @@
+<?php
+$string['pluginname'] = 'Email Templates';
+$string['manageheading'] = 'Custom Email Templates';
+$string['addtemplate'] = 'Add template';
+$string['edittitle'] = 'Edit template';
+$string['event'] = 'Event';
+$string['enabled'] = 'Enabled';
+$string['usefallback'] = 'Fallback to default';
+$string['subject'] = 'Subject';
+$string['body'] = 'Body';
+$string['language'] = 'Language';
+$string['placeholderpanel'] = 'Available placeholders';
+$string['savechanges'] = 'Save changes';
+$string['cancel'] = 'Cancel';
+$string['clone'] = 'Clone';
+$string['preview'] = 'Preview';
+$string['delete'] = 'Delete';
+$string['confirmdelete'] = 'Are you sure you want to delete this template?';
+$string['notemplates'] = 'No templates defined yet.';
+$string['err:capability'] = 'You do not have permission to manage email templates.';
+$string['err:unknown'] = 'Unknown error.';
+$string['status_active'] = 'Active';
+$string['status_inactive'] = 'Inactive';
+$string['fallback_yes'] = 'Yes';
+$string['fallback_no'] = 'No';
+$string['previewtitle'] = 'Preview rendered email';
+$string['sendto'] = 'Send to';
+$string['import'] = 'Import';
+$string['export'] = 'Export';
+$string['chooseevent'] = 'Select event';
+$string['langdefault'] = 'Default language (en)';
+$string['templatesaved'] = 'Template saved.';
+$string['templatedeleted'] = 'Template deleted.';
+$string['templatecloned'] = 'Template cloned.';
+$string['importsuccess'] = 'Templates imported successfully.';
+$string['exportsent'] = 'Export generated.';
+$string['event_user_created'] = 'User created';
+$string['event_user_enrolled'] = 'User enrolled';
+$string['event_course_completed'] = 'Course completed';
+$string['event_certificate_issued'] = 'Certificate issued';
+$string['capability:view'] = 'View email templates';
+$string['capability:edit'] = 'Create and edit email templates';
+$string['privacy:metadata'] = 'This plugin stores no personal data.';
+$string['event_user_password_reset_requested'] = 'Password reset requested';
+
+$string['settingspage'] = 'Email Templates settings';
+$string['setting_welcomeauths'] = 'Send "User created" welcome for these auth methods';
+$string['setting_welcomeauths_desc'] = 'When a user account is created and the authentication method is one of these (e.g., Nafath, OAuth2), the plugin will send the custom "User created" email. The plugin will still skip sending if the manual creation form requested Moodle to notify the user (Generate password and notify user), to avoid duplicates.';
+
+$string['subject'] = 'Subject';
+$string['fallback'] = 'Fallback to default';
+$string['actions'] = 'Actions';
+$string['addtemplate'] = 'Add template';
+$string['export'] = 'Export';
+$string['import'] = 'Import';
+
+$string['event_user_email_change_requested'] = 'User email change confirmation (request)';
+$string['supportemail'] = 'Support email';
+$string['event_analytics_no_teaching'] = 'Analytics: course has no teaching activity';
+

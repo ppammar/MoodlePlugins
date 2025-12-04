@@ -1,0 +1,112 @@
+<div class="local_csat_report mb-4">
+    <h3 class="text-center p-2 mb-4" style="background-color:#e9ecef; border-radius:4px;">
+        {{#str}} satisfactionbreakdown, local_csat_report {{/str}}
+    </h3>
+
+    <div class="row">
+        {{#general}}
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <div class="card-header text-center bg-light font-weight-bold">
+                    {{#str}} dimension_general, local_csat_report {{/str}}
+                </div>
+                <div class="card-body p-0">
+                    <table class="table table-bordered mb-0 text-center summary-table">
+                        <thead class="thead-light">
+                            <tr>
+                                <th>{{#str}} metric, local_csat_report {{/str}}</th>
+                                <th>{{#str}} value, local_csat_report {{/str}}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>{{#str}} scoredpoints, local_csat_report {{/str}}</td><td>{{scored}}</td></tr>
+                            <tr><td>{{#str}} totalpoints, local_csat_report {{/str}}</td><td>{{totalpoints}}</td></tr>
+                            <tr><td>{{#str}} submissions, local_csat_report {{/str}}</td><td>{{submissions}}</td></tr>
+                            <tr><td>{{#str}} satisfactionrate, local_csat_report {{/str}}</td><td>{{rate}}%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        {{/general}}
+
+        {{#platform}}
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <div class="card-header text-center bg-light font-weight-bold">
+                    {{#str}} dimension_platform, local_csat_report {{/str}}
+                </div>
+                <div class="card-body p-0">
+                    <table class="table table-bordered mb-0 text-center summary-table">
+                        <thead class="thead-light">
+                            <tr>
+                                <th>{{#str}} metric, local_csat_report {{/str}}</th>
+                                <th>{{#str}} value, local_csat_report {{/str}}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>{{#str}} scoredpoints, local_csat_report {{/str}}</td><td>{{scored}}</td></tr>
+                            <tr><td>{{#str}} totalpoints, local_csat_report {{/str}}</td><td>{{totalpoints}}</td></tr>
+                            <tr><td>{{#str}} submissions, local_csat_report {{/str}}</td><td>{{submissions}}</td></tr>
+                            <tr><td>{{#str}} satisfactionrate, local_csat_report {{/str}}</td><td>{{rate}}%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        {{/platform}}
+
+        {{#trainer}}
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <div class="card-header text-center bg-light font-weight-bold">
+                    {{#str}} dimension_trainer, local_csat_report {{/str}}
+                </div>
+                <div class="card-body p-0">
+                    <table class="table table-bordered mb-0 text-center summary-table">
+                        <thead class="thead-light">
+                            <tr>
+                                <th>{{#str}} metric, local_csat_report {{/str}}</th>
+                                <th>{{#str}} value, local_csat_report {{/str}}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>{{#str}} scoredpoints, local_csat_report {{/str}}</td><td>{{scored}}</td></tr>
+                            <tr><td>{{#str}} totalpoints, local_csat_report {{/str}}</td><td>{{totalpoints}}</td></tr>
+                            <tr><td>{{#str}} submissions, local_csat_report {{/str}}</td><td>{{submissions}}</td></tr>
+                            <tr><td>{{#str}} satisfactionrate, local_csat_report {{/str}}</td><td>{{rate}}%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        {{/trainer}}
+
+        {{#content}}
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <div class="card-header text-center bg-light font-weight-bold">
+                    {{#str}} dimension_content, local_csat_report {{/str}}
+                </div>
+                <div class="card-body p-0">
+                    <table class="table table-bordered mb-0 text-center summary-table">
+                        <thead class="thead-light">
+                            <tr>
+                                <th>{{#str}} metric, local_csat_report {{/str}}</th>
+                                <th>{{#str}} metric, local_csat_report {{/str}}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>{{#str}} scoredpoints, local_csat_report {{/str}}</td><td>{{scored}}</td></tr>
+                            <tr><td>{{#str}} totalpoints, local_csat_report {{/str}}</td><td>{{totalpoints}}</td></tr>
+                            <tr><td>{{#str}} submissions, local_csat_report {{/str}}</td><td>{{submissions}}</td></tr>
+                            <tr><td>{{#str}} satisfactionrate, local_csat_report {{/str}}</td><td>{{rate}}%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        {{/content}}
+    </div>
+</div>
+

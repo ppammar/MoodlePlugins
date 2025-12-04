@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XMLDB PATH="local/traineravailability/db" VERSION="2025112300"
+    COMMENT="Trainer availability conflict log"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="../../../lib/xmldb/xmldb.xsd">
+
+    <TABLES>
+        <TABLE NAME="local_traineravail_log" COMMENT="Trainer availability logs">
+            <FIELDS>
+
+                <FIELD NAME="id"              TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true" />
+                <FIELD NAME="timecreated"     TYPE="int" LENGTH="10" NOTNULL="true" />
+                <FIELD NAME="userid"          TYPE="int" LENGTH="10" NOTNULL="true" COMMENT="Trainer user ID" />
+                <FIELD NAME="courseid_target" TYPE="int" LENGTH="10" NOTNULL="true" COMMENT="Target course" />
+                <FIELD NAME="courseid_conflict" TYPE="int" LENGTH="10" NOTNULL="false" COMMENT="Conflicting course ID" />
+
+                <FIELD NAME="mode"       TYPE="char" LENGTH="10" NOTNULL="true" COMMENT="restrict|warn" />
+                <FIELD NAME="result"     TYPE="char" LENGTH="10" NOTNULL="true" COMMENT="blocked|allowed" />
+                <FIELD NAME="eventsource" TYPE="char" LENGTH="100" NOTNULL="false" COMMENT="event name" />
+                <FIELD NAME="enrolmethod" TYPE="char" LENGTH="100" NOTNULL="false" COMMENT="manual, cohort, etc" />
+                <FIELD NAME="message"     TYPE="text" NOTNULL="false" COMMENT="full log message" />
+
+                <FIELD NAME="actinguserid" TYPE="int" LENGTH="10" NOTNULL="false" COMMENT="Admin who performed action" />
+
+            </FIELDS>
+
+            <KEYS>
+                <KEY NAME="primary" TYPE="primary" FIELDS="id" />
+            </KEYS>
+
+            <INDEXES>
+                <INDEX NAME="userid_ix" UNIQUE="false" FIELDS="userid" />
+                <INDEX NAME="course_target_ix" UNIQUE="false" FIELDS="courseid_target" />
+                <INDEX NAME="timecreated_ix" UNIQUE="false" FIELDS="timecreated" />
+            </INDEXES>
+
+        </TABLE>
+    </TABLES>
+</XMLDB>

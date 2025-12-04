@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XMLDB PATH="local/paymentgate/db" VERSION="2025090402" COMMENT="Install XML for local_paymentgate">
+  <TABLES>
+    <TABLE NAME="local_paymentgate_tx" COMMENT="Payment attempts log">
+      <FIELDS>
+        <FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
+        <FIELD NAME="timecreated" TYPE="int" LENGTH="10" NOTNULL="true" DEFAULT="0"/>
+        <FIELD NAME="userid" TYPE="int" LENGTH="10" NOTNULL="true" DEFAULT="0"/>
+        <FIELD NAME="courseid" TYPE="int" LENGTH="10" NOTNULL="true" DEFAULT="0"/>
+        <FIELD NAME="gateway" TYPE="char" LENGTH="50" NOTNULL="true" DEFAULT="nelc"/>
+        <FIELD NAME="status" TYPE="char" LENGTH="20" NOTNULL="true" DEFAULT="pending"/>
+        <FIELD NAME="amount" TYPE="number" LENGTH="12" DECIMALS="2" NOTNULL="true" DEFAULT="0"/>
+        <FIELD NAME="currency" TYPE="char" LENGTH="10" NOTNULL="true" DEFAULT="SAR"/>
+        <FIELD NAME="payment_method" TYPE="char" LENGTH="32" NOTNULL="false"/>
+        <FIELD NAME="checkoutid" TYPE="char" LENGTH="100" NOTNULL="false"/>
+        <FIELD NAME="orderid" TYPE="char" LENGTH="64" NOTNULL="false"/>
+        <FIELD NAME="response_text" TYPE="text" NOTNULL="false"/>
+      </FIELDS>
+      <KEYS>
+        <KEY NAME="primary" TYPE="primary" FIELDS="id"/>
+      </KEYS>
+      <INDEXES>
+        <INDEX NAME="useridx" UNIQUE="false" FIELDS="userid"/>
+      </INDEXES>
+    </TABLE>
+  </TABLES>
+</XMLDB>
+

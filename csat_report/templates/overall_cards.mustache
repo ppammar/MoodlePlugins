@@ -1,0 +1,65 @@
+{{!
+    @template local_csat_report/overall_cards
+
+    Overall KPI cards for CSAT.
+    Context:
+    {
+      "satisfied": 120,
+      "neutral": 30,
+      "dissatisfied": 10,
+      "total": 160,
+      "csatpercent": 75
+    }
+}}
+
+<div class="row csat-overall-cards mb-3">
+    <div class="col-md-2 col-sm-6 mb-3">
+        <div class="card text-center border-success" style="border:1px solid;">
+            <div class="card-body">
+                <h5 class="card-title text-success">{{#str}}satisfied, local_csat_report{{/str}}</h5>
+                <p class="display-6 fw-bold">{{satisfied}}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-2 col-sm-6 mb-3">
+        <div class="card text-center border-secondary" style="border:1px solid;">
+            <div class="card-body">
+                <h5 class="card-title text-secondary">{{#str}}neutral, local_csat_report{{/str}}</h5>
+                <p class="display-6 fw-bold">{{neutral}}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-2 col-sm-6 mb-3">
+        <div class="card text-center border-danger" style="border:1px solid;">
+            <div class="card-body">
+                <h5 class="card-title text-danger">{{#str}}dissatisfied, local_csat_report{{/str}}</h5>
+                <p class="display-6 fw-bold">{{dissatisfied}}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-2 col-sm-6 mb-3">
+        <div class="card text-center border-primary" style="border:1px solid;">
+            <div class="card-body">
+                <h5 class="card-title text-primary">{{#str}}total, local_csat_report{{/str}}</h5>
+                <p class="display-6 fw-bold">{{total}}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-2 col-sm-6 mb-3">
+        <div class="card text-center border-primary" style="border:1px solid;">
+            <div class="card-body">
+                <h5 class="card-title text-primary">{{#str}}submissions, local_csat_report{{/str}}</h5>
+                <p class="display-6 fw-bold">{{samples}}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-2 col-sm-12 mb-3">
+        <div class="card text-center border-dark" style="border:1px solid;">
+            <div class="card-body">
+                <h5 class="card-title">{{#str}}csatpercent, local_csat_report{{/str}}</h5>
+                <p class="display-4 fw-bold" style="font-size:2rem; font-weight:bold;">{{csatpercent}}%</p>
+            </div>
+        </div>
+    </div>
+</div>
+

@@ -1,0 +1,28 @@
+/* Force Atto HTML source (CodeMirror) to stay LTR even on RTL pages */
+.editor_atto .CodeMirror,
+.editor_atto .CodeMirror pre,
+.editor_atto .CodeMirror-scroll,
+.editor_atto .CodeMirror-sizer,
+.editor_atto .CodeMirror-lines {
+  direction: ltr !important;
+  text-align: left !important;
+}
+
+/* Keep gutter on the left */
+.editor_atto .CodeMirror-gutters {
+  left: 0 !important;
+  right: auto !important;
+}
+
+/* Remove huge offsets that push code off-canvas in RTL */
+.dir-rtl .editor_atto .CodeMirror-sizer,
+.dir-rtl .editor_atto .CodeMirror-scroll {
+  margin: 0 !important;
+}
+
+/* Make sure the source area is visible */
+.editor_atto .CodeMirror {
+  min-height: 200px;         /* optional but helps */
+  height: auto;
+}
+

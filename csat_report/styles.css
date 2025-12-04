@@ -1,0 +1,25 @@
+/* Force LTR/RTL alignment for tables in csat_report dimension summary */
+.local_csat_report .table td {
+    vertical-align: middle;
+}
+
+/* Override left/right alignment for RTL support */
+[dir="rtl"] .local_csat_report .text-left {
+    text-align: right !important;
+}
+[dir="rtl"] .local_csat_report .text-right {
+    text-align: left !important;
+}
+
+
+/* Light polish for the two panels on the mapping page */
+.csat-card .mform .fitem {
+  margin-bottom: .5rem;
+}
+.csat-card .card-title {
+  font-weight: 600;
+}
+.csat-card-border {
+	border: 1px solid;
+	border-radius: 20px;
+}

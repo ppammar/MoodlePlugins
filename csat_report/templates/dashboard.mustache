@@ -1,0 +1,54 @@
+<div class="local-csat-report">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h3>{{title}}</h3>
+    <div class="btn-group">
+        <div>
+            <!--<a class="btn btn-sm btn-outline-primary" href="{{baseurl}}?download=csv">
+                {{#str}}export_csv, local_csat_report{{/str}}
+            </a>
+            <a class="btn btn-sm btn-outline-primary" href="{{baseurl}}?download=excel">
+                {{#str}}export_xls, local_csat_report{{/str}}
+            </a>-->
+        </div>
+    </div>
+  </div>
+
+  <div class="row mb-4">
+    <div class="col-md-6">
+      {{{csatchart}}}
+    </div>
+  </div>
+
+  {{#hasrows}}
+  <div class="table-responsive">
+    <table class="table table-striped table-sm">
+      <thead>
+      <tr>
+        <th>{{#str}} coursecol, local_csat_report {{/str}}</th>
+        <th>{{#str}} satisfied, local_csat_report {{/str}}</th>
+        <th>{{#str}} neutral, local_csat_report {{/str}}</th>
+        <th>{{#str}} dissatisfied, local_csat_report {{/str}}</th>
+        <th>{{#str}} total, local_csat_report {{/str}}</th>
+        <th>{{#str}} csatpercent, local_csat_report {{/str}}</th>
+      </tr>
+      </thead>
+      <tbody>
+      {{#rows}}
+        <tr>
+          <td><a href="{{courseurl}}">{{coursename}}</a></td>
+          <td>{{satisfied}}</td>
+          <td>{{neutral}}</td>
+          <td>{{dissatisfied}}</td>
+          <td>{{total}}</td>
+          <td>{{csatpercent}}</td>
+        </tr>
+      {{/rows}}
+      </tbody>
+    </table>
+  </div>
+  {{/hasrows}}
+
+  {{^hasrows}}
+    {{> local_csat_report/empty }}
+  {{/hasrows}}
+</div>

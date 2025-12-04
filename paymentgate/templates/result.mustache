@@ -1,0 +1,11 @@
+<div class="local-paymentgate-result card">
+  <div class="card-body">
+    {{#success}}
+      <div class="alert alert-success" role="alert">{{message}}</div>
+    {{/success}}
+    {{^success}}
+      <div class="alert alert-danger" role="alert">{{message}}</div>
+    {{/success}}
+    {{#code}}<small class="text-muted">{{#str}} result_code, local_paymentgate {{/str}}: {{code}}</small>{{/code}}
+  </div>
+</div>

@@ -1,0 +1,45 @@
+<?php
+namespace local_externalcontactform\table;
+
+defined('MOODLE_INTERNAL') || die();
+
+require_once($CFG->libdir . '/tablelib.php');
+
+class submissions_table extends \table_sql {
+    public function __construct($uniqueid) {
+        parent::__construct($uniqueid);
+
+        $this->define_columns(['timecreated','user','email','phone','beneficiarytype','requesttype','requesttitle','status','view']);
+        $this->define_headers([
+            get_string('time'),
+            get_string('user'),
+            get_string('field:email', 'local_externalcontactform'),
+            get_string('field:mobile', 'local_externalcontactform'),
+            get_string('field:beneficiarytype', 'local_externalcontactform'),
+            get_string('field:requesttype', 'local_externalcontactform'),
+            get_string('field:title', 'local_externalcontactform'),
+            get_string('status', 'local_externalcontactform'),
+            get_string('view')
+        ]);
+        $this->sortable(true, 'timecreated', SORT_DESC);
+        $this->no_sorting('view');
+
+        $fields = "s.id, s.timecreated, s.userid, s.userfullname, s.useremail, s.userphone, s.beneficiarytype, s.requesttype, s.requesttitle, s.status";
+        $from = "{local_externalcontactform_subm} s";
+        $this->set_sql($fields, $from, "1=1", []);
+        $this->define_baseurl(new \moodle_url('/local/externalcontactform/manage.php'));
+    }
+
+    public function col_timecreated($row) { return userdate($row->timecreated); }
+    public function col_user($row) {
+        if (!empty($row->userid)) {
+            return \html_writer::link(new \moodle_url('/user/profile.php', ['id'=>$row->userid]), s($row->userfullname));
+        }
+        return s($row->userfullname);
+    }
+    public function col_status($row) { return s($row->status); }
+    public function col_view($row) {
+        $url = new \moodle_url('/local/externalcontactform/view.php', ['id' => $row->id]);
+        return \html_writer::link($url, get_string('view'));
+    }
+}

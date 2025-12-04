@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XMLDB PATH="local/emailtemplate/db" VERSION="2025100500" COMMENT="Email Template plugin schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <TABLES>
+    <TABLE NAME="local_emailtmpl" COMMENT="Email template per event">
+      <FIELDS>
+        <FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
+        <FIELD NAME="eventname" TYPE="char" LENGTH="255" NOTNULL="true" COMMENT="e.g. \core\event\user_created"/>
+        <FIELD NAME="enabled" TYPE="int" LENGTH="1" NOTNULL="true" DEFAULT="1"/>
+        <FIELD NAME="usefallback" TYPE="int" LENGTH="1" NOTNULL="true" DEFAULT="1" COMMENT="Fallback to Moodle default if no lang match"/>
+        <FIELD NAME="timecreated" TYPE="int" LENGTH="10" NOTNULL="true"/>
+        <FIELD NAME="timemodified" TYPE="int" LENGTH="10" NOTNULL="true"/>
+      </FIELDS>
+      <KEYS>
+        <KEY NAME="primary" TYPE="primary" FIELDS="id"/>
+        <KEY NAME="uniq_event" TYPE="unique" FIELDS="eventname"/>
+      </KEYS>
+    </TABLE>
+
+    <TABLE NAME="local_emailtmpl_lang" COMMENT="Lang-specific subject/body">
+      <FIELDS>
+        <FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
+        <FIELD NAME="templateid" TYPE="int" LENGTH="10" NOTNULL="true"/>
+        <FIELD NAME="lang" TYPE="char" LENGTH="30" NOTNULL="true" COMMENT="e.g. en, fr, en_us"/>
+        <FIELD NAME="subject" TYPE="text" NOTNULL="true" />
+        <FIELD NAME="body" TYPE="text" NOTNULL="true" />
+        <FIELD NAME="format" TYPE="int" LENGTH="2" NOTNULL="true" DEFAULT="1" COMMENT="FORMAT_HTML=1"/>
+        <FIELD NAME="timecreated" TYPE="int" LENGTH="10" NOTNULL="true"/>
+        <FIELD NAME="timemodified" TYPE="int" LENGTH="10" NOTNULL="true"/>
+      </FIELDS>
+      <KEYS>
+        <KEY NAME="primary" TYPE="primary" FIELDS="id"/>
+        <KEY NAME="fk_template" TYPE="foreign" FIELDS="templateid" REFTABLE="local_emailtmpl" REFFIELDS="id"/>
+      </KEYS>
+      <INDEXES>
+        <INDEX NAME="uniq_tpl_lang" UNIQUE="true" FIELDS="templateid,lang"/>
+      </INDEXES>
+    </TABLE>
+  </TABLES>
+</XMLDB>

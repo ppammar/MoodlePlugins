@@ -1,0 +1,33 @@
+<?php
+$string['pluginname'] = 'Cequens SMS';
+$string['apiurl'] = 'API URL';
+$string['apikey'] = 'API Key';
+$string['sender'] = 'Sender Name';
+$string['enablereg'] = 'Send SMS on User Registration';
+$string['enableenrol'] = 'Send SMS on Course Enrollment';
+$string['enablereset'] = 'Send SMS on Password Reset';
+$string['templatesection'] = 'SMS Templates';
+$string['templatereg'] = 'User Registration Template';
+$string['templateenrol'] = 'Enrollment Template';
+$string['templatereset'] = 'Password Reset Template';
+$string['selectusers'] = 'Select Users';
+$string['message'] = 'Message';
+$string['smssent'] = 'SMS sent successfully.';
+$string['viewlogs'] = 'View SMS Logs';
+$string['user'] = 'User';
+$string['phone'] = 'Phone';
+$string['course'] = 'Course';
+$string['status'] = 'Status';
+$string['time'] = 'Time Sent';
+$string['messagecontent'] = 'Message Content';
+$string['sendsms'] = 'Send SMS';
+$string['noeligibleusers'] = 'No eligible users with valid phone number';
+
+$string['bulksms'] = 'Send Bulk SMS';
+$string['csvfile'] = 'CSV with phone numbers';
+$string['csvhelp'] = 'Upload a CSV (one number per line). Allowed: digits only. 05xxxxxxxx will be auto-converted to 9665xxxxxxxx. Recommended format: country code + number with no plus (e.g., 9665xxxxxxxx).';
+$string['sendbulksms'] = 'Send Bulk SMS';
+$string['linesprocessed'] = 'Lines processed: {$a}';
+$string['numbersparsed'] = 'Valid numbers: {$a}';
+$string['numberssent'] = 'Messages sent: {$a}';
+$string['invalidnumbers'] = 'Invalid numbers (showing first 10 of {$a}):';

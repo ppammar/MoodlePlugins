@@ -1,0 +1,258 @@
+table.success-rate-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.success-rate-table th {
+    border-top: 2px solid #ccc;
+    text-align: center;
+    padding: 8px;
+}
+
+.success-rate-table td {
+    padding: 8px;
+    text-align: center;
+}
+
+.success-rate-table .fullname-col {
+    border-left: 2px solid #ccc;
+    text-align: start;
+    direction: ltr;
+}
+
+.dir-rtl .success-rate-table .fullname-col {
+    text-align: end;
+    direction: rtl;
+}
+
+.success-rate-table .executive-col {
+    border-right: 2px solid #ccc;
+    text-align: end;
+}
+
+.dir-rtl .success-rate-table .executive-col {
+    text-align: start;
+}
+
+.success-rate-table .overallavg td {
+    font-weight: bold;
+    border-bottom: 2px solid #ccc;
+}
+
+.success-title {
+    margin: 20px 0 10px 0;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+table.success-rate-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.success-rate-table th {
+    border-top: 2px solid #ccc;
+    border-left: 2px solid #ccc;
+    border-right: 2px solid #ccc;
+    text-align: center;
+    padding: 8px;
+}
+
+.success-rate-table td {
+    padding: 8px;
+    text-align: center;
+}
+
+.success-rate-table .fullname-col {
+    text-align: start;
+    direction: ltr;
+}
+
+.dir-rtl .success-rate-table .fullname-col {
+    text-align: end;
+    direction: rtl;
+}
+
+.success-rate-table .executive-col {
+    text-align: end;
+}
+
+.dir-rtl .success-rate-table .executive-col {
+    text-align: start;
+}
+
+.success-rate-table .overallavg {
+    font-weight: bold;
+    border-top: 1px solid #ccc;
+    border-bottom: 2px solid #ccc;
+}
+
+.border-left {
+    border-left: 2px solid #ccc !important;
+}
+
+.border-right {
+    border-right: 2px solid #ccc !important;
+}
+
+.success-kpis {
+    margin-top: 2rem;
+}
+
+.success-kpi-table {
+    width: auto;
+    border-collapse: collapse;
+}
+
+.success-kpi-table td {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+.dir-rtl .success-kpi-table td {
+    text-align: right;
+}
+.success-kpi-table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.success-kpi-table td {
+    border: 1px solid #ccc;
+    padding: 6px;
+    vertical-align: top;
+}
+/* Container style */
+.success-rate-reps {
+    border: 1px solid #ccc; /* standard grey */
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Center align the title */
+.success-rate-title {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.success-rate-title h3 {
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Optional: table spacing & cleaner visuals */
+.success-rate-table, .success-kpi-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.success-rate-table th,
+.success-rate-table td,
+.success-kpi-table td {
+    padding: 8px;
+    text-align: center;
+    border-top: 1px solid #ccc;
+}
+
+.success-rate-table th.border-left,
+.success-rate-table td.border-left {
+    border-left: 1px solid #ccc;
+}
+
+.success-rate-table th.border-right,
+.success-rate-table td.border-right {
+    border-right: 1px solid #ccc;
+}
+
+.overallavg {
+    background-color: #f9f9f9;
+    font-weight: bold;
+}
+
+.success-kpi-table td {
+    border-top: 1px solid #ccc;
+    text-align: left;
+}
+
+/* System report filter UI */
+.systemreport-filter-box {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #fafafa;
+}
+
+.systemreport-filter-row {
+    margin-bottom: 10px;
+}
+
+.systemreport-export-row {
+    margin-top: 10px;
+}
+
+/* Full table border */
+table.fullbordered {
+    border: 1px solid #ccc !important;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table.fullbordered th,
+table.fullbordered td {
+    border: 1px solid #ccc !important;
+    padding: 6px 8px;
+    vertical-align: middle;
+}
+.systemreport-export-bottom {
+    margin-top: 20px;
+    text-align: center;
+}
+/* Table border */
+table.fullbordered {
+    border: 1px solid #ccc !important;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table.fullbordered th,
+table.fullbordered td {
+    border: 1px solid #ccc !important;
+    padding: 6px 8px;
+}
+
+/* Filter box */
+.systemreport-filter-box {
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+}
+
+/* Bottom export button */
+.systemreport-export-bottom {
+    margin-top: 25px;
+    text-align: center;
+}
+
+/* Positive & negative color coding */
+.greenval { color: #0a7c0a; font-weight: bold; }
+.redval   { color: #c00000; font-weight: bold; }
+
+/* RTL support */
+html[dir="rtl"] .systemreport-filter-row label {
+    margin-left: 10px;
+    margin-right: 0;
+}
+html[dir="rtl"] table.fullbordered {
+    direction: rtl;
+}
+html[dir="rtl"] table.fullbordered th,
+html[dir="rtl"] table.fullbordered td {
+    text-align: right;
+}
+

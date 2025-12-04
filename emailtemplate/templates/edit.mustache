@@ -1,0 +1,17 @@
+<div class="row">
+  <div class="col-md-8">
+    {{{formhtml}}}
+  </div>
+  <div class="col-md-4">
+    <div class="card">
+      <div class="card-header">{{#str}}placeholderpanel, local_emailtemplate{{/str}}</div>
+      <div class="card-body">
+        <ul class="list-unstyled small">
+          {{#placeholders}}
+            <li><code>{{key}}</code> — {{label}}</li>
+          {{/placeholders}}
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>

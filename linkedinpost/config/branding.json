@@ -1,0 +1,32 @@
+{
+  "default": {
+    "en": {
+      "message": "I’m pleased to share that I’ve earned the “{coursename}” certificate via {brandname}. This program has equipped me with valuable knowledge and skills to apply in my professional journey.",
+      "image": "images/default.jpg"
+    },
+    "ar": {
+      "message": "سعدت بحصولي على شهادة “{coursename}” عبر {brandname}. لقد زودني هذا البرنامج بالمعرفة والمهارات القيمة لتطبيقها في مسيرتي المهنية.",
+      "image": "images/default-ar.jpg"
+    }
+  },
+  "courseid_155": {
+    "en": {
+      "message": "I’m pleased to share that I’ve earned the “{coursename}” certificate from @SDAIA through SAMAI, the One Million Saudis in AI Initiative. The program equipped me with the fundamentals of generative AI, its ethical use, and practical ways to leverage it for greater productivity and business impact. I’m confident these skills will positively influence my daily work and enhance my quality of life.\n\nBecome one of the #initiative_hashtag\nJoin #SAMAI now: https://samai.futurex.sa",
+      "image": "images/samai_cert1.png"
+    },
+    "ar": {
+      "message": "سعدت بحصولي على شهادة “{coursename}” من @سدايا ضمن مبادرة “سماي” مليون سعودي للذكاء الاصطناعي، التي تعلمت فيها أساسيات الذكاء الاصطناعي التوليدي، وأخلاقياته، وتوظيفه لتعزيز الإنتاجية والأعمال، وسيحدث ما تعلمته أثراً إيجابياً في تحسين أداء أعمالي اليومية ورفع جودة حياتي.\n\nكن واحداً من #مليون_سعودي_AI\nانضم لـ #سماي : https://samai.futurex.sa",
+      "image": "images/samai_cert1.png"
+    }
+  },
+  "courseid_156": {
+    "en": {
+      "message": "I’m pleased to share that I’ve earned the “{coursename}” certificate from @SDAIA through SAMAI, the One Million Saudis in AI Initiative. The program equipped me with the fundamentals of generative AI, its ethical use, and practical ways to leverage it for greater productivity and business impact. I’m confident these skills will positively influence my daily work and enhance my quality of life.\n\nBecome one of the #initiative_hashtag\nJoin #SAMAI now: https://samai.futurex.sa",
+      "image": "images/samai_cert1.png"
+    },
+    "ar": {
+      "message": "سعدت بحصولي على شهادة “{coursename}” من @سدايا ضمن مبادرة “سماي” مليون سعودي للذكاء الاصطناعي، التي تعلمت فيها أساسيات الذكاء الاصطناعي التوليدي، وأخلاقياته، وتوظيفه لتعزيز الإنتاجية والأعمال، وسيحدث ما تعلمته أثراً إيجابياً في تحسين أداء أعمالي اليومية ورفع جودة حياتي.\n\nكن واحداً من #مليون_سعودي_AI\nانضم لـ #سماي : https://samai.futurex.sa",
+      "image": "images/samai_cert1.png"
+    }
+  }
+}

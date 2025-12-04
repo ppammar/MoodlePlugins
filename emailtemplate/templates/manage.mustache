@@ -1,0 +1,72 @@
+{{! File: local/emailtemplate/templates/manage.mustache }}
+
+<h2 class="mb-3">{{title}}</h2>
+
+<div class="mb-3">
+  {{#canedit}}
+    <a class="btn btn-primary me-2" href="{{addurl}}">{{#str}}addtemplate, local_emailtemplate{{/str}}</a>
+  {{/canedit}}
+  <a class="btn btn-secondary me-2" href="{{exporturl}}">{{#str}}export, local_emailtemplate{{/str}}</a>
+  {{#canedit}}
+    <a class="btn btn-secondary" href="{{importurl}}">{{#str}}import, local_emailtemplate{{/str}}</a>
+  {{/canedit}}
+</div>
+
+<div class="card">
+  <div class="table-responsive">
+    <table class="generaltable table table-striped">
+      <thead>
+        <tr>
+          <th>{{#str}}event, local_emailtemplate{{/str}}</th>
+          <th>{{#str}}subject, local_emailtemplate{{/str}}</th>
+          <th class="text-center">{{#str}}enabled, local_emailtemplate{{/str}}</th>
+          <th class="text-center">{{#str}}fallback, local_emailtemplate{{/str}}</th>
+          <th class="text-end">{{#str}}actions, local_emailtemplate{{/str}}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#hasrows}}
+          {{#rows}}
+          <tr>
+            <td>
+              <div>{{eventlabel}}</div>
+              <div class="text-muted small">{{eventname}}</div>
+            </td>
+            <td>
+              <div>{{subject}}</div>
+              <div class="text-muted small mt-1">
+                {{#langs}}
+                  <span class="badge bg-light text-dark me-1">{{.}}</span>
+                {{/langs}}
+                {{^langs}}
+                  <span class="text-muted">{{#str}}none{{/str}}</span>
+                {{/langs}}
+              </div>
+            </td>
+            <td class="text-center">
+              {{#enabled}}<span class="badge bg-success">{{enabledlabel}}</span>{{/enabled}}
+              {{^enabled}}<span class="badge bg-secondary">{{enabledlabel}}</span>{{/enabled}}
+            </td>
+            <td class="text-center">
+              {{#fallback}}<span class="badge bg-info">{{fallbacklabel}}</span>{{/fallback}}
+              {{^fallback}}<span class="badge bg-light text-muted">{{fallbacklabel}}</span>{{/fallback}}
+            </td>
+            <td class="text-end">
+              <a class="btn btn-outline-secondary btn-sm me-1" href="{{editurl}}">{{#str}}edit{{/str}}</a>
+              <a class="btn btn-info btn-sm text-white me-1" href="{{previewurl}}">{{#str}}preview, local_emailtemplate{{/str}}</a>
+              {{#canedit}}
+                {{! Uncomment if you want clone }}
+                
+                <a class="btn btn-danger btn-sm" href="{{deleteurl}}" data-action="delete">{{#str}}delete{{/str}}</a>
+              {{/canedit}}
+            </td>
+          </tr>
+          {{/rows}}
+        {{/hasrows}}
+        {{^hasrows}}
+          <tr><td colspan="5" class="text-center text-muted">{{#str}}nothingtodisplay{{/str}}</td></tr>
+        {{/hasrows}}
+      </tbody>
+    </table>
+  </div>
+</div>

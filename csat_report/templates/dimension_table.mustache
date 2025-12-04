@@ -1,0 +1,52 @@
+{{!
+    @template local_csat_report/dimension_table
+
+    Dimension breakdown table (General, Trainer, Content, Platform).
+    Context:
+    {
+      "rows": [
+        {
+          "dimension": "General satisfaction with the workshop",
+          "satisfied": 120,
+          "neutral": 30,
+          "dissatisfied": 10,
+          "total": 160,
+          "csatpercent": 75
+        },
+        ...
+      ]
+    }
+}}
+
+<table class="table table-bordered table-striped csat-dimension-table">
+    <thead class="thead-light">
+        <tr>
+            <th>{{#str}}dimension, local_csat_report{{/str}}</th>
+            <th>{{#str}}satisfied, local_csat_report{{/str}}</th>
+            <th>{{#str}}neutral, local_csat_report{{/str}}</th>
+            <th>{{#str}}dissatisfied, local_csat_report{{/str}}</th>
+            <th>{{#str}}total, local_csat_report{{/str}}</th>
+            <th>{{#str}}csatpercent, local_csat_report{{/str}}</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{#rows}}
+        <tr>
+            <td>{{dimension}}</td>
+            <td>{{satisfied}}</td>
+            <td>{{neutral}}</td>
+            <td>{{dissatisfied}}</td>
+            <td>{{total}}</td>
+            <td>{{csatpercent}}%</td>
+        </tr>
+        {{/rows}}
+        {{^rows}}
+        <tr>
+            <td colspan="6" class="text-center text-muted">
+                {{#str}}noactivitydata, local_csat_report{{/str}}
+            </td>
+        </tr>
+        {{/rows}}
+    </tbody>
+</table>
+

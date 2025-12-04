@@ -1,0 +1,22 @@
+<div class="systemreport-filter-box">
+    <form method="get" action="">
+        <div class="systemreport-filter-row">
+            <label>{{#str}} category {{/str}}:</label>
+            <select name="categoryid" onchange="this.form.submit()">
+                {{#categoryoptions}}
+                <option value="{{id}}" {{#isselected}}selected{{/isselected}}>
+                    {{name}}
+                </option>
+                {{/categoryoptions}}
+            </select>
+        </div>
+
+        <div class="systemreport-filter-row">
+            <label>{{#str}} search {{/str}}:</label>
+            <input type="text" name="search" value="{{searchvalue}}" placeholder="Search by course name or shortname">
+        </div>
+
+        <button class="btn btn-secondary">{{#str}} filter, local_success_rate {{/str}}</button>
+    </form>
+</div>
+

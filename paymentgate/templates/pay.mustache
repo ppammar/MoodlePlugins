@@ -1,0 +1,9 @@
+<div class="local-paymentgate-pay card">
+  <div class="card-body">
+    <h3>{{#str}} pay_title, local_paymentgate {{/str}}</h3>
+    <p class="lead">{{#str}} pay_amount, local_paymentgate {{/str}}: <strong>{{amount}} {{currency}}</strong></p>
+    <form method="post">
+      {{{ form }}}
+    </form>
+  </div>
+</div>

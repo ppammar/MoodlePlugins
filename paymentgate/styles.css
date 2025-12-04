@@ -1,0 +1,13 @@
+/* Loaded only for unpaid users (see lib.php). Soft-disable enrol submits. */
+#region-main form#enrolselfbutton input[type=submit],
+#region-main form.enrolmentoptions input[type=submit],
+#region-main button[name="enrolme"],
+#region-main input#id_submitbutton,
+#region-main .enrolbuttons input[type=submit] {
+    opacity: 0.35;
+    pointer-events: none;
+}
+
+.local-paymentgate-alert {
+    margin-bottom: 1rem;
+}

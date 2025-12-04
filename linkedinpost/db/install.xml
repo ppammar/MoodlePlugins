@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XMLDB PATH="local/linkedinpost/db" VERSION="2025081400" COMMENT="LinkedIn Certificate Share plugin DB schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+    <TABLES>
+        <TABLE NAME="linkedinpost_tokens" COMMENT="Stores LinkedIn OAuth tokens for each user">
+            <FIELDS>
+                <FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true" COMMENT="Primary key" />
+                <FIELD NAME="userid" TYPE="int" LENGTH="10" NOTNULL="true" COMMENT="User ID from Moodle user table" />
+                <FIELD NAME="accesstoken" TYPE="text" NOTNULL="true" COMMENT="LinkedIn access token" />
+                <FIELD NAME="expires" TYPE="int" LENGTH="10" NOTNULL="true" COMMENT="Token expiry timestamp (Unix time)" />
+                <FIELD NAME="timecreated" TYPE="int" LENGTH="10" NOTNULL="true" COMMENT="Record creation time (Unix time)" />
+            </FIELDS>
+
+            <KEYS>
+                <KEY NAME="primary" TYPE="primary" FIELDS="id" />
+                <KEY NAME="userid_fk" TYPE="foreign" FIELDS="userid" REFTABLE="user" REFFIELDS="id" COMMENT="References Moodle user table" />
+            </KEYS>
+        </TABLE>
+    </TABLES>
+
+</XMLDB>

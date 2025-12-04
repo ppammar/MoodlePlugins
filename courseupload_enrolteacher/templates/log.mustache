@@ -1,0 +1,44 @@
+{{! Template for log page }}
+<div class="mb-3">
+  <h3>{{#str}} logpagetitle, local_courseupload_enrolteacher {{/str}}</h3>
+  <p class="text-muted">{{help}}</p>
+  <form method="get" class="form-inline">
+    <label class="mr-2" for="limit">Limit</label>
+    <input type="number" min="1" max="1000" name="limit" id="limit" value="{{limit}}" class="form-control d-inline-block" style="width: 100px;">
+    <button class="btn btn-secondary ml-2" type="submit">Apply</button>
+  </form>
+</div>
+
+{{#hasrows}}
+  <div class="table-responsive">
+    <table class="table table-striped table-sm">
+      <thead>
+        <tr>
+          <th>{{#str}} time, core {{/str}}</th>
+          <th>{{#str}} course, core {{/str}}</th>
+          <th>Email</th>
+          <th>{{#str}} role, core {{/str}}</th>
+          <th>{{#str}} status, local_courseupload_enrolteacher {{/str}}</th>
+          <th>{{#str}} reason, local_courseupload_enrolteacher {{/str}}</th>
+          <th>{{#str}} user, core {{/str}}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#rows}}
+          <tr>
+            <td>{{time}}</td>
+            <td><a href="{{wwwroot}}/course/view.php?id={{courseid}}">{{coursename}}</a></td>
+            <td>{{email}}</td>
+            <td>{{role}}</td>
+            <td>{{status}}</td>
+            <td>{{reason}}</td>
+            <td>{{username}}</td>
+          </tr>
+        {{/rows}}
+      </tbody>
+    </table>
+  </div>
+{{/hasrows}}
+{{^hasrows}}
+  <div class="alert alert-info">{{#str}} nothingtodisplay, core {{/str}}</div>
+{{/hasrows}}

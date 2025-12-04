@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XMLDB PATH="local/externalcontactform/db" VERSION="2025110600" COMMENT="External Contact Form plugin">
+  <TABLES>
+    <TABLE NAME="local_externalcontactform_subm" COMMENT="External contact form submissions">
+      <FIELDS>
+        <FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
+        <FIELD NAME="timecreated" TYPE="int" LENGTH="10" NOTNULL="true"/>
+        <FIELD NAME="userid" TYPE="int" LENGTH="10" NOTNULL="false"/>
+        <FIELD NAME="ipaddress" TYPE="char" LENGTH="45" NOTNULL="false"/>
+        <FIELD NAME="useragent" TYPE="text" NOTNULL="false"/>
+        <FIELD NAME="userfullname" TYPE="char" LENGTH="255" NOTNULL="true"/>
+        <FIELD NAME="useremail" TYPE="char" LENGTH="100" NOTNULL="true"/>
+        <FIELD NAME="userphone" TYPE="char" LENGTH="50" NOTNULL="true"/>
+        <FIELD NAME="useriddisplay" TYPE="char" LENGTH="100" NOTNULL="false"/>
+        <FIELD NAME="beneficiarytype" TYPE="char" LENGTH="50" NOTNULL="true"/>
+        <FIELD NAME="requesttype" TYPE="char" LENGTH="50" NOTNULL="true"/>
+        <FIELD NAME="requesttitle" TYPE="char" LENGTH="255" NOTNULL="true"/>
+        <FIELD NAME="message" TYPE="text" NOTNULL="true"/>
+        <FIELD NAME="status" TYPE="char" LENGTH="10" NOTNULL="true" DEFAULT="new"/>
+        <FIELD NAME="hasfiles" TYPE="int" LENGTH="1" NOTNULL="true" DEFAULT="0"/>
+      </FIELDS>
+      <KEYS>
+        <KEY NAME="primary" TYPE="primary" FIELDS="id"/>
+      </KEYS>
+      <INDEXES>
+        <INDEX NAME="userid_idx" UNIQUE="false" FIELDS="userid"/>
+        <INDEX NAME="time_idx" UNIQUE="false" FIELDS="timecreated"/>
+        <INDEX NAME="status_idx" UNIQUE="false" FIELDS="status"/>
+      </INDEXES>
+    </TABLE>
+  </TABLES>
+</XMLDB>
